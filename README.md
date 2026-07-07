@@ -1,16 +1,22 @@
-# React + Vite
+# GGoBOOK (꼬북) — 프론트엔드
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+웹툰 · 웹소설 통합 플랫폼 **GGoBOOK**의 프론트엔드입니다.
+React + Vite로 구축했으며, 약 40여 개 페이지의 일관된 디자인 시스템, TTS 스트리밍, 무한 스크롤, 댓글 시스템을 구현했습니다.
 
-Currently, two official plugins are available:
+## 기술 스택
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- React + Vite
 
-## React Compiler
+## 연관 저장소
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [ggobook-backend](https://github.com/woals10006-commits/ggobook-backend) — Spring Boot 백엔드
+- [ggobook-ai](https://github.com/woals10006-commits/ggobook-ai) — AI (TTS · 챗봇)
 
-## Expanding the ESLint configuration
+## 실행
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm install
+npm run dev
+```
+
+→ http://localhost:5173
